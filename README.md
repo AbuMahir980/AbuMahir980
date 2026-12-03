@@ -1,36 +1,51 @@
 # Qudus Adebola Lawal
 
-**Frontend Engineer | React & TypeScript | Nigeria**
+**Software Engineer | Frontend & Backend Development | Nigeria**
 
-I build dashboards, operational tools and customer applications with payment workflows. My work covers component architecture, API integration, state management and testing, with additional experience in React Native and Expo.
+I like to follow a click all the way through: the interface someone uses, the request it sends, the data it changes, and what happens when something goes wrong.
 
-## Engineering focus
+That curiosity shapes how I build software. My strongest professional experience is in React and TypeScript, building operational dashboards and customer applications. My work also includes Node.js/Express API contributions, database-backed workflows and React Native/Expo development.
 
-- **Dashboards:** telemetry, charts, maps, role-based workflows and efficient data filtering.
-- **Customer applications:** onboarding, enrolment, validation and backend-verified payment flows.
-- **Frontend foundations:** reusable components, typed APIs, authentication and clear loading, empty, error and offline states.
-- **Mobile:** React Native/Expo architecture, offline expense synchronization and implementation review.
+## What I bring to a team
 
-## Public projects
+- Turning operational needs into interfaces, workflows and development tasks.
+- Building reusable components, managing application state and connecting interfaces to APIs.
+- Working through authentication, permissions, payment verification and failure states.
+- Investigating API behaviour with Postman, Bruno and the browser DevTools Network tab.
 
-### [Peer AI](https://github.com/AbuMahir980/peer-ai)
-My personal open-source TypeScript/Node.js toolkit for guiding AI coding assistants through written plans, acceptance criteria and code reviews. Includes MCP integration and a CI gate for checking review records against commits.
+I also bring application security knowledge to development and review. A working feature still needs careful checks around access, dependencies, sensitive data and unexpected input.
 
-[View on npm](https://www.npmjs.com/package/peer-ai)
+## Tools I work with
 
-### [Mizaniya](https://github.com/AbuMahir980/mizaniya)
-A local-first budgeting PWA organized around salary cycles. Built with React, TypeScript and IndexedDB, with integer-based money calculations and a framework-independent core. In development.
+| Area | Technologies |
+|---|---|
+| Languages | TypeScript, JavaScript, Python, HTML/CSS |
+| Web and mobile | React, React Native, Expo |
+| State and data fetching | TanStack Query, Redux Toolkit, Zustand |
+| UI engineering | shadcn/ui, Chakra UI, Tailwind CSS, design systems and tokens |
+| Backend and integration | Node.js, Express, REST APIs, MySQL, MongoDB, MCP |
+| Testing and debugging | Postman, Bruno, browser DevTools, Jest, React Testing Library |
+| Delivery | Git, GitHub Actions, code review, acceptance criteria |
+| Application security | SAST, DAST, SCA, OWASP Top 10, SonarQube, Snyk, OWASP ZAP |
 
-For these projects, I define architecture and acceptance criteria, direct AI-assisted implementation, and review the resulting changes.
+## Selected integration work
 
-## Main tools
+### TSG Labs — Forward-Deployed Engineering Build Exercise
 
-React · TypeScript · JavaScript · React Native · Expo  
-TanStack Query · Redux Toolkit · Zustand · REST APIs · Axios  
-Tailwind CSS · Ant Design · Jest · Vitest · React Testing Library · Playwright
+A sales-assistant prototype connecting six TypeScript MCP tools with Google Sheets and Paystack test payments.
 
-## Contact
+The exercise covered inventory, reservations, payment verification and fulfilment through a WhatsApp simulator, with documented gaps before a real deployment.
 
-[Portfolio](https://qudus-portfolio.netlify.app/) · [Email](mailto:lawalqudus980@gmail.com)
+[Explore the repository](https://github.com/AbuMahir980/tsg-labs-build-exercsie)
 
-Open to frontend engineering roles and relevant contract opportunities.
+## How I work with AI
+
+I use AI coding assistants to support implementation and investigation. My role includes defining requirements and acceptance criteria, reviewing changes, checking behaviour and questioning assumptions. Generated code still needs engineering judgment.
+
+I’m continuing to strengthen my backend and Python skills while applying security knowledge to the applications I work on.
+
+## Connect
+
+I’m interested in paid software engineering opportunities, frontend and suitable full-stack roles building useful products and operational tools.
+
+[LinkedIn](https://www.linkedin.com/in/qudus-lawal-7277ab267/) · [Email](mailto:lawalqudus980@gmail.com)
