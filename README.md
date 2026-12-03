@@ -1,6 +1,6 @@
 # Qudus Adebola Lawal
 
-**Software Engineer | Frontend & Backend Development | Nigeria**
+**Software Engineer | Frontend & Backend Development | Application security | Nigeria**
 
 I like to follow a click all the way through: the interface someone uses, the request it sends, the data it changes, and what happens when something goes wrong.
 
