@@ -1,51 +1,68 @@
 # Qudus Adebola Lawal
 
-**Software Engineer | Frontend & Backend Development | Application security | Nigeria**
+**Software Engineer | Frontend Engineering, Backend Integration & Applied AI**
 
-I like to follow a click all the way through: the interface someone uses, the request it sends, the data it changes, and what happens when something goes wrong.
+[Portfolio](https://quduslawal.vercel.app) · [LinkedIn](https://www.linkedin.com/in/qudus-lawal-7277ab267/)
 
-That curiosity shapes how I build software. My strongest professional experience is in React and TypeScript, building operational dashboards and customer applications. My work also includes Node.js/Express API contributions, database-backed workflows and React Native/Expo development.
+I build software for a world beyond the screen.
 
-## What I bring to a team
+I'm interested in what happens beyond the interface: the systems it communicates with, the data it depends on, the decisions it enables, and what happens when things go wrong.
 
-- Turning operational needs into interfaces, workflows and development tasks.
-- Building reusable components, managing application state and connecting interfaces to APIs.
-- Working through authentication, permissions, payment verification and failure states.
-- Investigating API behaviour with Postman, Bruno and the browser DevTools Network tab.
+My strongest professional experience is in React and TypeScript, building operational dashboards, customer-facing applications and digital workflows. My work also extends into mobile development, backend integration, application security and AI-assisted engineering.
 
-I also bring application security knowledge to development and review. A working feature still needs careful checks around access, dependencies, sensitive data and unexpected input.
+I care about understanding the problem before choosing the technology, and building software that people can depend on.
 
-## Tools I work with
+## What I work on
 
-| Area | Technologies |
-|---|---|
-| Languages | TypeScript, JavaScript, Python, HTML/CSS |
-| Web and mobile | React, React Native, Expo |
-| State and data fetching | TanStack Query, Redux Toolkit, Zustand |
-| UI engineering | shadcn/ui, Chakra UI, Tailwind CSS, design systems and tokens |
-| Backend and integration | Node.js, Express, REST APIs, MySQL, MongoDB, MCP |
-| Testing and debugging | Postman, Bruno, browser DevTools, Jest, React Testing Library |
-| Delivery | Git, GitHub Actions, code review, acceptance criteria |
-| Application security | SAST, DAST, SCA, OWASP Top 10, SonarQube, Snyk, OWASP ZAP |
+- **Frontend engineering:** Accessible, responsive web and mobile applications, design systems, state management and complex operational interfaces.
+- **Backend integration:** REST APIs, authentication, authorization, database-backed workflows and payment integrations.
+- **Applied AI:** AI evaluation, structured tool calling, workflow automation and AI-assisted software development.
+- **Application security and quality:** Dependency analysis, security testing, automated regression testing, debugging and performance optimization.
 
-## Selected integration work
+## Selected projects
 
-### TSG Labs — Forward-Deployed Engineering Build Exercise
+| Project | Engineering focus |
+| --- | --- |
+| [Personal Portfolio](https://github.com/AbuMahir980/quduslawal-portfolio) | Next.js architecture, accessibility, automated testing, application security and production deployment. |
+| [Peer AI](https://github.com/AbuMahir980/peer-ai) | Open-source AI evaluation, structured review criteria, deliberate defect testing and CI verification. |
+| [Forward-Deployed Engineering Build Exercise](https://github.com/AbuMahir980/tsg-labs-build-exercsie) | Technical assessment exploring MCP tools, conversational workflows, business automation and third-party integrations. |
 
-A sales-assistant prototype connecting six TypeScript MCP tools with Google Sheets and Paystack test payments.
+Additional professional work involving operational intelligence, geospatial interfaces, educational platforms and mobile application architecture is presented on my [portfolio](https://quduslawal.vercel.app).
 
-The exercise covered inventory, reservations, payment verification and fulfilment through a WhatsApp simulator, with documented gaps before a real deployment.
+## Engineering in practice
 
-[Explore the repository](https://github.com/AbuMahir980/tsg-labs-build-exercsie)
+My personal portfolio was an opportunity to apply software engineering principles across an entire development lifecycle, from requirements and architecture to testing, security hardening and production delivery.
 
-## How I work with AI
+- 60 successful automated test executions across four viewport configurations, verified locally and in production.
+- Production Lighthouse performance scores of 97 on mobile and 100 on desktop.
+- Lighthouse accessibility, best practices and SEO scores of 100 on both configurations.
+- Application security assessments using Snyk, Semgrep and OWASP ZAP.
+- Production deployment with HTTPS, security headers, caching and technical SEO.
 
-I use AI coding assistants to support implementation and investigation. My role includes defining requirements and acceptance criteria, reviewing changes, checking behaviour and questioning assumptions. Generated code still needs engineering judgment.
+[Visit the live application](https://quduslawal.vercel.app) · [Explore the engineering documentation](https://github.com/AbuMahir980/quduslawal-portfolio)
 
-I’m continuing to strengthen my backend and Python skills while applying security knowledge to the applications I work on.
+## Technical toolkit
 
-## Connect
+| Area | Technologies and practices |
+| --- | --- |
+| Languages | TypeScript, JavaScript, HTML, CSS, SQL |
+| Web and mobile | React, Next.js, React Native, Expo |
+| State management | Redux Toolkit, TanStack Query, Zustand, Context API |
+| Interface engineering | Tailwind CSS, Motion, MapLibre GL, Recharts |
+| Backend and integration | Node.js, Express, MySQL, REST APIs, Paystack, SendGrid |
+| Applied AI | MCP, tool calling, evaluation rubrics, structured workflows |
+| Testing and quality | Playwright, axe-core, ESLint, Postman, Bruno, Lighthouse |
+| Application security | SCA, SAST, DAST, OWASP, Snyk, Semgrep, OWASP ZAP |
+| Development and delivery | Git, GitHub, GitHub Actions, Yarn, Vercel |
 
-I’m interested in paid software engineering opportunities, frontend and suitable full-stack roles building useful products and operational tools.
+## Currently developing
 
-[LinkedIn](https://www.linkedin.com/in/qudus-lawal-7277ab267/) · [Email](mailto:lawalqudus980@gmail.com)
+I'm deepening my backend engineering capabilities through the IBM JavaScript Backend Developer Professional Certificate, alongside learning Python and exploring AI systems, agentic workflows and secure software architecture.
+
+My goal is to become an engineer who can understand a real-world problem, design an appropriate solution, integrate the necessary systems, and carry it through to reliable delivery.
+
+---
+
+Based in Lagos, Nigeria. Open to local and global engineering opportunities.
+
+[Portfolio](https://quduslawal.vercel.app) · [LinkedIn](https://www.linkedin.com/in/qudus-lawal-7277ab267/)
